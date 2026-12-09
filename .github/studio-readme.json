@@ -1,0 +1,16 @@
+{
+  "title": "mine-moives",
+  "description": "抓取我喜欢的电影",
+  "navigation": {
+    "项目介绍": "#overview",
+    "许可": "#license",
+    "问题反馈": "https://github.com/phenix3443/mine-moives/issues"
+  },
+  "badges": [
+    {
+      "label": "License",
+      "url": "https://github.com/phenix3443/mine-moives/blob/master/LICENSE",
+      "image": "https://img.shields.io/github/license/phenix3443/mine-moives"
+    }
+  ]
+}
